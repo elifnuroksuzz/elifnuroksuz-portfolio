@@ -1,0 +1,20 @@
+# bağımlılıklar
+/node_modules
+
+# derleme
+/.next/
+/out/
+next-env.d.ts
+*.tsbuildinfo
+
+# ortam değişkenleri (şifreler buraya, asla repoya değil)
+.env*
+!.env.example
+
+# test
+/coverage
+
+# diğer
+.DS_Store
+npm-debug.log*
+.vercel
